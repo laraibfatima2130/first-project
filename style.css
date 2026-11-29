@@ -1,0 +1,1227 @@
+/* =========================================================
+   FITZONE - FINAL CLEAN CSS - PORI WEBSITE KE LIYE
+   Light Blue + White Theme - Koi Duplicate Nahi
+========================================================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{ scroll-behavior: smooth; }
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7fdff;
+    color: #234b63;
+    line-height: 1.7;
+}
+a{ text-decoration: none; }
+img{ max-width: 100%; display: block; }
+
+/* ================= NAVBAR ================= */
+header{
+    width: 100%;
+    background: linear-gradient(90deg, #073b72, #07558f, #0879b5);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+.navbar{
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+    min-height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+/* ================= NAVBAR LOGO ================= */
+.logo{
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo img{
+    width: 115px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+.nav-links a{
+    color: #dcecf4;
+    font-size: 15px;
+    font-weight: 600;
+}
+.nav-links a:hover,
+.nav-links a.active{ color: #27d7ff; }
+.join-btn{
+    background: linear-gradient(90deg, #398fff, #16d9f4);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: 800;
+    font-size: 14px;
+    box-shadow: 0 8px 22px rgba(22,190,255,0.35);
+}
+.join-btn:hover{ transform: translateY(-3px); }
+.main-btn{
+    background: linear-gradient(90deg, #398fff, #16d9f4);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: 800;
+    display: inline-block;
+}
+
+/* ================= COMMON ================= */
+.section{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 85px 0;
+}
+.heading{
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+.heading h2{
+    font-size: 35px;
+    margin: 10px 0 15px;
+    color: #073b72;
+}
+.heading h2 span{ color: #08aee2; }
+.heading p:last-child{ color: #3e6687; }
+.section-tag{
+    display: inline-block;
+    background: white;
+    color: #087fa8;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+/* ================= HOME HERO ================= */
+.hero{
+    width: 100%;
+    min-height: 590px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(120deg, #0c3d75 0%, #1169a8 42%, #16a6d6 72%, #20d8ee 100%);
+    color: white;
+}
+.hero-content{ width: 55%; position: relative; z-index: 2; }
+.hero .section-tag{
+    color: white;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.4);
+}
+.hero h1{
+    font-size: 58px;
+    line-height: 1.02;
+    margin: 18px 0;
+    color: white;
+}
+.hero h1 span{ color: #20e1ff; }
+.hero-text{
+    max-width: 600px;
+    color: #e8faff;
+    margin-bottom: 28px;
+    font-size: 17px;
+}
+.hero-buttons{ display: flex; gap: 15px; }
+.second-btn{
+    border: 1px solid rgba(255,255,255,0.8);
+    color: white;
+    padding: 11px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    background: rgba(255,255,255,0.08);
+}
+.hero-box{
+    width: 410px;
+    min-height: 450px;
+    position: relative;
+    z-index: 2;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 20px 60px rgba(0,25,80,0.25);
+    overflow: hidden;
+}
+.circle{
+    width: 340px; height: 340px;
+    background: linear-gradient(145deg, #1a8ed1, #20dcf3);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 20px; overflow: hidden;
+}
+.circle img{ width: 100%; height: 100%; object-fit: cover; }
+.hero-box h2{ color: white; font-size: 20px; }
+.hero-box p{ color: #26e0ff; font-weight: 700; letter-spacing: 3px; }
+
+/* ================= HOME ABOUT ================= */
+.about{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+.about-image{
+    width: 50%;
+    min-height: 400px;
+    background: transparent;
+    border-radius: 25px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 15px 40px rgba(4, 158, 235, 0.413);
+}
+.fitness-card{
+    background: rgb(199, 239, 249);
+    width: 400px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 60, 110, 0.244);
+}
+.fitness-card img{ width: 100%; height: 240px; object-fit: cover; border-radius: 12px; }
+.fitness-card h3{ color: #087db6; margin: 12px 0 5px; }
+.fitness-card p{ color: #50718b; }
+.about-content{ width: 60%; }
+.about-content .section-tag{  font-size: 16px;
+    font-weight: bold;
+    background: #b4d4f6; color: rgb(5, 42, 117); border: 2px solid #08aee2;  padding: 10px 20px;   border-radius: 10px;}
+.about-content h2{ font-size: 35px; color: #073b72; margin: 10px 0 15px; }
+.about-content h2 span{ color: #08aee2; }
+.about-content p{ color: #2a6087; margin-bottom: 15px; }
+.features{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 25px 0;
+}
+.features div{ color: #123f65; font-weight: 600; }
+
+/* ================= GOALS ================= */
+.goals{
+    background: linear-gradient(135deg, #b9eefd, #e7faff, #b2e8fa);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 55px 8%;
+}
+.goal-card{
+    background: rgb(255, 255, 255);
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #b8eefb;
+    box-shadow: 0 10px 30px rgba(10,113,170,0.12);
+}
+.goal-card .icon{ width: 100%; height: 170px; overflow: hidden; border-radius: 13px; margin-bottom: 15px; }
+.goal-card .icon img{ width: 100%; height: 100%; object-fit: cover; }
+.goal-card h3{ color: #073b72; margin: 10px 0; }
+.goal-card p{ color: #547189; }
+
+/* ================= WORKOUTS HOME ================= */
+#workouts .section-tag{ font-size: 16px; padding: 10px 22px; background: #073b72; color: #ffffff; border: 1px solid #08aee2; }
+.workouts{
+    background: linear-gradient(135deg, #eafcff, #c1efff);
+    width: 100%;
+    padding-left: 8%; padding-right: 8%;
+}
+.workout-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+.workout-card{
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #b8eefb;
+    box-shadow: 0 10px 35px rgba(5,100,160,0.13);
+}
+.workout-icon{ width: 100%; height: 200px; margin-bottom: 15px; overflow: hidden; border-radius: 13px; }
+.workout-icon img{ width: 100%; height: 100%; object-fit: cover; }
+.workout-card h3{ color: #073b72; margin-bottom: 10px; }
+.workout-card p{ color: #55738a; margin-bottom: 20px; }
+.workout-card a{ color: #009fd3; font-weight: 700; }
+
+/* ================= BMI ================= */
+.bmi-section{
+    background: linear-gradient(135deg, #bceeff, #dff9ff, #b4edff);
+    padding: 70px 8%;
+}
+.section-tag {
+    font-size: 20px;
+    font-weight: bold;
+}
+.bmi-box{
+    max-width: 1100px; margin: auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 50px;
+}
+.bmi-box > div{ flex: 1; }
+.bmi-box h2{ font-size: 35px; color: #073b72; margin: 10px 0 15px; }
+.bmi-box h2 span{ color: #08aee2; }
+.bmi-box p{ color: #41637c; }
+.calculator{
+    background: rgb(255, 252, 252);
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0,100,160,0.15);
+}
+.calculator input{
+    width: 100%; padding: 14px; margin-bottom: 12px;
+    border: 1px solid #b5dce9; border-radius: 10px; outline: none;
+    background: #f8fdff; color: #17476b;
+}
+.calculator button,
+.contact-form button{
+    width: 100%; border: none;
+    background: linear-gradient(90deg, #368fff, #13d9f2);
+    color: white; padding: 14px; border-radius: 30px;
+    font-weight: 700; cursor: pointer;
+}
+#result{ margin-top: 15px; color: #008dbd; font-weight: 700; }
+
+/* ================= TRAINERS ================= */
+.trainers{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    font-size: 20px;
+}
+.trainer-card{
+    background: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,100,160,0.12);
+}
+.trainer-photo{
+    height: 250px;
+    background: linear-gradient(145deg, #9ce4ff, #d9f8ff);
+    border-radius: 13px;
+    overflow: hidden; margin-bottom: 18px;
+     font-size: 20px;
+}
+.trainer-photo img{ width: 100%; height: 100%; object-fit: contain; }
+.trainer-card h3{ color: #073b72; }
+.trainer-card p{ color: #009fd1; font-weight: 700; }
+.trainer-card h3{
+    color: #073b72;
+    font-size: 20px;
+}
+
+.trainer-card p{  color: #009fd1; font-weight: 700;  font-size: 25px;}
+/* ================= CONTACT ================= */
+.contact{
+    display: flex; gap: 70px; align-items: center;
+    background: linear-gradient(135deg, #caf4ff, #ebfbff);
+}
+.contact-info, .contact-form{ width: 50%; }
+.contact-info h2{ font-size: 35px; color: #073b72; margin: 10px 0 15px; }
+.contact-info h2 span{ color: #08aee2; }
+.contact-info > p{ color: #42647c; margin-bottom: 20px; }
+.info p{ color: #17496c; margin: 10px 0; font-weight: 500; }
+.contact-form{
+    background: white;
+    padding: 30px; border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0,100,160,0.13);
+}
+.contact-form input,
+.contact-form textarea{
+    width: 100%; padding: 14px; margin-bottom: 15px;
+    border: 1px solid #b8dce9; border-radius: 10px;
+    outline: none; background: #f9fdff; font-family: Arial;
+}
+.contact-form textarea{ height: 120px; resize: vertical; }
+
+/* ================= ABOUT HERO ================= */
+.about-hero{
+    min-height: 470px;
+    display: flex; align-items: center;
+    padding: 80px 8%;
+    background: linear-gradient(135deg, #a8eaf7 0%, #1dd1f5 55%, #f4fdff 100%);
+}
+.about-hero-content{ max-width: 700px; }
+.about-hero h1{
+    font-size: 54px; line-height: 1.05; font-weight: 900;
+    color: #073b72; margin-bottom: 22px;
+}
+.about-hero h1 span{ color: #08aee2; }
+.about-intro{ max-width: 650px; color: #445f71; font-size: 17px; margin-bottom: 30px; }
+.about-btn{
+    display: inline-block; background: #18b8df; color: white;
+    padding: 13px 27px; border-radius: 30px; font-size: 14px; font-weight: 800;
+}
+
+/* ================= MORE THAN A GYM - LIGHT ================= */
+.about-main{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 80px 7%;
+    background: linear-gradient(135deg, #a8eaf7, #d9f8ff, #eafaff);
+}
+.about-image-box{
+    border-radius: 25px;
+    overflow: hidden;
+    line-height: 0;
+    background: #073b72;
+}
+.about-image-box img{
+    width: 100%; height: 420px; object-fit: cover;
+    border-radius: 25px; box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+.about-text .section-tag{ background: #073b72; color: #ffffff; border: 1px solid #08aee2; box-shadow: 0 6px 18px rgba(7,59,114,0.2); }
+.about-text h2{ font-size: 38px; line-height: 1.2; color: #073b72; margin-bottom: 18px; }
+.about-text h2 span{ color: #08aee2; }
+.about-text p{ color: #445f71; margin-bottom: 12px; font-size: 15px; }
+.about-features{
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px;
+}
+.about-features div{
+    background: white;
+    border: 1px solid #b8eefb;
+    padding: 11px 14px;
+    border-radius: 10px;
+    font-weight: 700;
+    color: #073b72;
+    font-size: 14px;
+}
+.about-features span{ color: #08aee2; margin-right: 6px; }
+
+/* ================= WHY CHOOSE - LIGHT ================= */
+.why-section{
+    padding: 85px 7%;
+    background: linear-gradient(135deg, #a8eaf7, #d9f8ff, #f4fdff);
+    text-align: center;
+}
+.section-heading{ max-width: 700px; margin: auto; }
+.section-heading h2{ font-size: 36px; color: #073b72; margin-bottom: 10px; }
+.section-heading h2 span{ color: #08aee2; }
+.section-heading > p{ color: #445f71; font-size: 16px; line-height: 1.8; }
+.why-cards{
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;
+    max-width: 1150px; margin: 45px auto 0;
+}
+.why-card{
+    background: white;
+    border: 1px solid #b8eefb;
+    padding: 35px 25px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+.why-card .icon{
+    width: 65px; height: 65px; margin: 0 auto 18px;
+    border-radius: 50%; background: #d9f8ff;
+    display: flex; align-items: center; justify-content: center; font-size: 28px;
+}
+.why-card h3{ color: #073b72; margin-bottom: 10px; font-size: 20px; }
+.why-card p{ color: #617d8c; font-size: 14px; line-height: 1.8; }
+
+/* ================= TRAIN SMART - LIGHT ================= */
+.approach-section{
+    min-height: 340px;
+    padding: 100px 7%;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    background: linear-gradient(135deg, #a8eaf7, #d9f8ff, #eafaff);
+}
+.approach-content{ max-width: 750px; margin: auto; }
+.approach-section h2{ font-size: 38px; color: #073b72; line-height: 1.2; margin-bottom: 15px; }
+.approach-section h2 span{ color: #08aee2; }
+.approach-section p{ color: #445f71; font-size: 17px; line-height: 1.9; max-width: 650px; margin: 0 auto 28px; }
+
+/* Trainers / Our Team label */
+#trainers .section-tag{ font-size: 14px; padding: 10px 22px; background: #073b72; color: #ffffff; border: 1px solid #08aee2; }
+
+/* ================= MEMBERSHIP HOME - DARK ================= */
+.membership-section{
+    background: linear-gradient(90deg, #114c8b, #227dc2, #1dacf9);
+    padding: 90px 7%; color: white; text-align: center;
+}
+.membership-heading{ max-width: 700px; margin: auto; }
+.membership-tag{ color: #e4c35d; font-size: 20px; font-weight: 700; letter-spacing: 3px; }
+.membership-heading h2{ font-size: 40px; margin: 10px 0; color: white; }
+.membership-heading h2 span{ color: #e4c35d; }
+.membership-heading p:last-child{ color: #d9eef5; }
+.plans{
+    max-width: 1200px; margin: 55px auto 0;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;
+}
+.plans .plan-card{
+    background: linear-gradient(145deg, #28638a, #0b588e);
+    border: 1px solid rgba(255,255,255,0.13);
+    padding: 35px 30px; min-height: 480px;
+    display: flex; flex-direction: column;
+    border-radius: 8px; text-align: left;
+}
+.plans .plan-card.featured{ border: 1px solid #d8bb59; transform: translateY(-8px); }
+.plans .plan-card .plan-name{ color: #c0d4de; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+.plans .plan-card .price{ font-family: Georgia, serif; font-size: 42px; color: #e7c95f; margin: 15px 0 25px; }
+.plans .plan-card .price span{ font-size: 20px; }
+.plans .plan-card .price small{ color: #9baab2; font-size: 13px; font-family: Arial; }
+.plans .plan-card ul{ list-style: none; margin-bottom: 30px; }
+.plans .plan-card li{ color: #e2e9ed; padding: 9px 0; font-size: 14px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.plans .plan-card li.disabled{ color: #9fb0ba; }
+.plans .plan-card .plan-btn{
+    margin-top: auto; text-align: center; padding: 12px 18px;
+    border: 1px solid #78858b; color: white; font-size: 12px; font-weight: 700; letter-spacing: 1px; background: transparent;
+}
+.plans .plan-card .plan-btn.yellow{ background: #e2c55c; border-color: #e2c55c; color: #071a27; }
+
+/* ================= MEMBERSHIP PAGE ================= */
+.membership-hero{
+    min-height: 420px; display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 70px 8%;
+    background: linear-gradient(120deg, #1f5694, #2495db, #13b6df, #11e4fc); color: white;
+}
+.membership-content{ max-width: 800px; }
+.membership-content h1{ font-size: 48px; line-height: 1.1; margin: 20px 0; color: white; }
+.membership-content h1 span{ color: #21e1ff; }
+.membership-content p:last-child{ color: #e9fbff; font-size: 17px; max-width: 650px; margin: auto; }
+.membership-page-section{
+    padding: 80px 8%;
+    background: linear-gradient(135deg, #e8fbff, #c9f4ff, #f1fdff);
+}
+.plans-container{
+    max-width: 1200px; margin: auto;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;
+}
+.plans-container .plan-card{
+    background: white; border: 1px solid rgba(150,220,240,0.45);
+    border-radius: 20px; overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0,100,160,0.13);
+    display: flex; flex-direction: column; position: relative;
+}
+.plans-container .plan-card.popular{ border: 2px solid #14c9ed; transform: translateY(7px); }
+.plan-top{
+    text-align: center; padding: 32px 25px 25px;
+    background: linear-gradient(145deg, #082f5c, #075e92); color: white;
+}
+.plans-container .plan-card:nth-child(2) .plan-top{ background: linear-gradient(145deg, #096b91, #09b6d7); }
+.plans-container .plan-card:nth-child(3) .plan-top{ background: linear-gradient(145deg, #06436d, #087fb0); }
+.plan-label{ color: #aeefff; font-size: 12px; letter-spacing: 2px; font-weight: 700; }
+.plans-container .plan-card .plan-name{ color: white; font-size: 28px; margin: 8px 0 12px; }
+.plans-container .plan-card .price{ color: #20e0ff; font-size: 45px; font-weight: 700; margin: 0; font-family: Arial; }
+.plans-container .plan-card .price span{ font-size: 23px; }
+.plans-container .plan-card .price small{ color: #d9f9ff; font-size: 13px; font-weight: normal; }
+.plan-body{ padding: 28px; display: flex; flex-direction: column; flex: 1; }
+.plan-body ul{ list-style: none; margin-bottom: 30px; }
+.plan-body li{ color: #315b76; padding: 9px 0; border-bottom: 1px solid #e5f3f7; font-size: 14px; }
+.plan-body li.disabled{ color: #a2b4bd; }
+.plans-container .plan-card .plan-btn{
+    margin-top: auto; width: 100%; padding: 13px; border: 1px solid #08bde4;
+    border-radius: 30px; background: transparent; color: #087ca8;
+    font-weight: 700; cursor: pointer; text-align: center; display: block; font-size: 14px;
+}
+.popular-badge{
+    position: absolute; top: 0; right: 0;
+    background: #18d1ef; color: #063c60;
+    font-size: 10px; font-weight: 700; padding: 7px 15px;
+    border-radius: 0 0 0 15px; letter-spacing: 1px; z-index: 3;
+}
+
+/* ================= JOIN FORM ================= */
+.membership-form-section{
+    padding: 80px 8%;
+    background: linear-gradient(135deg, #07345f, #075c8d, #0ba8c9);
+}
+.membership-form-box{
+    max-width: 1050px; margin: auto;
+    display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 50px; align-items: center;
+}
+.form-intro h2{ color: white; font-size: 35px; margin: 15px 0; }
+.form-intro h2 span{ color: #20e0ff; }
+.form-intro p:last-child{ color: #d9f7ff; line-height: 1.8; }
+#membershipForm{
+    background: white; padding: 30px; border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,30,70,0.25);
+}
+.form-row{ display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+#membershipForm input, #membershipForm select, #membershipForm textarea{
+    width: 100%; padding: 14px; margin-bottom: 15px;
+    border: 1px solid #b9dce7; border-radius: 9px; outline: none;
+    background: #f9fdff; color: #17476b; font-family: Arial;
+}
+#membershipForm textarea{ height: 120px; resize: vertical; }
+.submit-membership{
+    width: 100%; padding: 14px; border: none; border-radius: 30px;
+    background: linear-gradient(90deg, #368fff, #14d9f1);
+    color: white; font-weight: 700; cursor: pointer;
+}
+
+/* ================= REVIEWS - FIXED ================= */
+.reviews-section{
+    background: linear-gradient(135deg, #073b72, #0879b5);
+    padding: 80px 8% 150px; color: rgb(251, 250, 250);
+}
+.reviews-heading{ text-align: center; margin-bottom: 50px; }
+.reviews-heading p{ color: #e4c35d; font-size: 20px; letter-spacing: 3px; font-weight: 800; }
+.reviews-heading h2{ font-family: Georgia, serif; font-size: 40px; margin-top: 10px; color: white; }
+.reviews-heading h2 span{ color: #e4c35d; }
+.reviews{
+    max-width: 1200px; margin:auto;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;
+}
+.review-card{
+    background: #fdfdfd;
+    padding: 5px 8px; min-height: 220px;
+    border: 1px solid #96e7fb;
+    border-radius: 18px; color: #1a3a52;
+    box-shadow: 0 15px 40px rgba(6, 6, 6, 0.25);
+}
+.quote{ color: #08aee2; font-size: 55px; font-family: Georgia, serif; height: 45px; }
+.review-card > p{ color: #1a3a52; font-size: 15px; line-height: 1.8; margin: 15px 0 25px; font-style: normal; font-weight: 600; }
+.member{
+    display: flex; align-items: center; gap: 12px;
+    border-top: 1px solid #d0ebf4; padding-top: 18px;
+}
+.member-photo{
+    width: 42px; height: 42px; border-radius: 50%; background: #ddecf3;
+    display: flex; align-items: center; justify-content: center; font-size: 22px;
+}
+.member h4{ color: #073b72; font-size: 14px; }
+.member small{ color: #08aee2; font-size: 12px; font-weight: 700; }
+
+/* ================= WORKOUT PAGE ================= */
+.workout-hero{
+    min-height: 330px; display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 60px 8%;
+    background: linear-gradient(135deg, #073b72, #0879b5, #13c8e8); color: white;
+}
+.workout-hero-content{ max-width: 750px; }
+.workout-hero h1{ font-size: 48px; line-height: 1.1; margin: 10px 0 15px; color: white; }
+.workout-hero h1 span{ color: #28e2ff; }
+.workout-hero-content > p:last-child{ color: #e5faff; font-size: 16px; max-width: 650px; margin: auto; }
+.workout-page{
+    width: 100%; padding: 75px 7% 90px;
+    background: linear-gradient(135deg, #eafcff, #d4f7ff, #f4fdff);
+}
+.workout-intro{ text-align: center; max-width: 700px; margin: 0 auto 45px; }
+.workout-intro h2{ font-size: 34px; color: #073b72; margin-bottom: 8px; }
+.workout-intro h2 span{ color: #08acd9; }
+.workout-intro p{ color: #55738a; font-size: 16px; }
+.all-workouts{
+    width: 100%; max-width: 1250px; margin: auto;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;
+}
+.workout-item{
+    background: white; border-radius: 22px; overflow: hidden;
+    border: 1px solid #b8eefb; box-shadow: 0 12px 35px rgba(5,91,135,0.14);
+    position: relative;
+}
+.workout-image{ height: 245px; width: 100%; position: relative; overflow: hidden; background: #bcefff; }
+.workout-image img{ width: 100%; height: 100%; object-fit: cover; }
+.workout-number{
+    position: absolute; top: 15px; right: 15px;
+    width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;
+    border-radius: 50%; background: white; color: #067db4;
+    font-size: 13px; font-weight: 800; z-index: 2;
+}
+.workout-name{ padding: 24px 24px 25px; }
+.workout-label{ display: inline-block; color: #08a8d5; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 8px; }
+.workout-name h3{ color: #073b72; font-size: 22px; margin-bottom: 8px; }
+.workout-name p{ color: #5b7589; font-size: 14px; line-height: 1.7; margin-bottom: 16px; }
+.workout-name a{ color: #078fc1; font-size: 14px; font-weight: 800; }
+.workout-cta{
+    padding: 75px 8%; text-align: center;
+    background: linear-gradient(135deg, #0b4789, #0e91c9, #1cc7e6); color: white;
+}
+.workout-cta h2{ font-size: 35px; margin: 12px 0; color: white; }
+.workout-cta h2 span{ color: #28e2ff; }
+.workout-cta p{ color: #010f13; margin-bottom: 25px; }
+
+/* ================= NEWSLETTER ================= */
+.newsletter{
+    background: linear-gradient(90deg, #0b9fce, #087db5);
+    padding: 30px 8%; color: white;
+}
+.newsletter-content{
+    max-width: 1200px; margin: auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 30px;
+}
+.newsletter h2{ font-size: 25px; margin-bottom: 3px; }
+.newsletter p{ color: #d8f7ff; font-size: 14px; }
+#newsletterForm{ display: flex; width: 480px; max-width: 100%; }
+#newsletterEmail{ flex: 1; padding: 13px 15px; border: none; outline: none; font-size: 14px; }
+#newsletterForm button{ border: none; background: #07558f; color: white; padding: 0 22px; cursor: pointer; font-weight: 700; }
+
+/* ================= FOOTER ================= */
+footer{
+    background: linear-gradient(135deg, #06151f, #091f2d, #06131d);
+    color: white; padding: 55px 8% 20px;
+}
+.footer-main, .footer-content{
+    max-width: 1200px; margin: auto;
+    display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 40px; padding-bottom: 30px;
+}
+.footer-logo, .footer-content .logo{ font-size: 25px; font-weight: 700; color: white; margin-bottom: 15px; }
+.footer-logo span, .footer-content .logo span{ color: #26d9f4; }
+.brand-column p, .footer-content p{ color: #91a7b3; max-width: 300px; font-size: 14px; }
+.footer-column h3, .footer-links h3{ font-size: 13px; color: white; margin-bottom: 18px; letter-spacing: 1px; }
+.footer-column a, .footer-links a{
+    display: block; color: #9eafb8; font-size: 13px; margin-bottom: 10px;
+}
+.footer-column a:hover, .footer-links a:hover{ color: #25d9f3; padding-left: 4px; }
+.footer-column p{ color: #9eafb8; font-size: 13px; margin-bottom: 12px; }
+/* ================= SOCIAL MEDIA ICONS ================= */
+.social{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.social a{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #f5f9fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+.social a:hover{
+    background: #25d9f3;
+    transform: translateY(-4px);
+}
+.social a img{
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    display: block;
+}
+.social a:focus-visible{
+    outline: 2px solid #25d9f3;
+    outline-offset: 3px;
+}
+.footer-contact-btn{
+    border: 1px solid #25cfe9; display: inline-block !important;
+    padding: 9px 18px; margin-top: 8px; color: #25d9f3 !important;
+}
+.footer-bottom, .copyright{
+    max-width: 1200px; margin: auto;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding-top: 20px;
+    display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    text-align: center; color: #728892; font-size: 12px;
+}
+.bottom-links{ display: flex; gap: 20px; }
+.bottom-links a{ color: #81949e; font-size: 12px; }
+.top-button{
+    position: fixed; right: 20px; bottom: 20px;
+    width: 42px; height: 42px; border-radius: 50%;
+    background: #e2c45b; color: #071b2a;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; font-weight: 700; z-index: 500;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px){
+    .nav-links{ display: none; }
+    .hero{ flex-direction: column; text-align: center; }
+    .hero-content{ width: 100%; }
+    .hero-buttons{ justify-content: center; }
+    .hero-box{ width: 100%; max-width: 410px; }
+    .about{ flex-direction: column; }
+    .about-image, .about-content{ width: 100%; }
+    .goals, .workout-container, .trainers, .plans, .reviews, .plans-container, .all-workouts{ grid-template-columns: 1fr; }
+    .plans .plan-card.featured, .plans-container .plan-card.popular{ transform: none; }
+    .bmi-box{ flex-direction: column; }
+    .contact{ flex-direction: column; }
+    .contact-info, .contact-form{ width: 100%; }
+    .membership-form-box{ grid-template-columns: 1fr; }
+    .newsletter-content{ flex-direction: column; text-align: center; }
+    .footer-main, .footer-content{ grid-template-columns: 1fr 1fr; }
+    .footer-bottom, .copyright{ flex-direction: column; text-align: center; }
+    .about-main{ grid-template-columns: 1fr; gap: 35px; }
+    .why-cards{ grid-template-columns: 1fr; }
+    .about-hero h1{ font-size: 40px; }
+}
+@media (max-width: 550px){
+    .navbar{ width: 94%; }
+    .join-btn{ padding: 9px 15px; font-size: 12px; }
+    .hero{ padding: 55px 6%; }
+    .hero h1{ font-size: 38px; }
+    .hero-buttons{ flex-direction: column; }
+    .circle{ width: 270px; height: 270px; }
+    .hero-box{ min-height: 390px; }
+    .section{ width: 90%; padding: 60px 0; }
+    .heading h2, .about-content h2, .contact-info h2, .bmi-box h2{ font-size: 28px; }
+    .features{ grid-template-columns: 1fr; }
+    .fitness-card{ width: 90%; }
+    .membership-section, .reviews-section, .membership-page-section, .membership-form-section{ padding-left: 5%; padding-right: 5%; padding-top: 60px; padding-bottom: 60px; }
+    .membership-heading h2, .reviews-heading h2{ font-size: 30px; }
+    .membership-content h1{ font-size: 30px; }
+    .form-row{ grid-template-columns: 1fr; gap: 0; }
+    #membershipForm{ padding: 22px; }
+    .plan-body{ padding: 23px; }
+    .newsletter{ padding: 30px 5%; }
+    #newsletterForm{ flex-direction: column; }
+    #newsletterEmail{ width: 100%; margin-bottom: 8px; }
+    #newsletterForm button{ padding: 13px; }
+    .footer-main, .footer-content{ grid-template-columns: 1fr; gap: 30px; }
+    .about-hero{ padding: 55px 6%; }
+    .about-hero h1{ font-size: 32px; }
+    .about-image-box img{ height: 300px; }
+    .about-text h2, .section-heading h2, .approach-section h2{ font-size: 28px; }
+    .approach-section{ padding: 70px 6%; min-height: 300px; }
+    .workout-hero h1{ font-size: 31px; }
+    .workout-page{ padding: 55px 5% 70px; }
+}
+
+/* =========================================================
+   SERVICE DETAILS
+========================================================= */
+
+.service-details{
+    padding: 80px 8%;
+    background: #f7fdff;
+}
+
+.service-detail-card{
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 38px;
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+
+    background: #ffffff;
+    border: 1px solid #d9f1fa;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(70, 150, 180, 0.10);
+
+    transition: 0.3s ease;
+}
+
+.service-detail-card:hover{
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(70, 150, 180, 0.18);
+}
+
+.service-detail-icon{
+    min-width: 85px;
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e6f8ff;
+    border-radius: 22px;
+
+    font-size: 38px;
+
+    border: 1px solid #ccecf7;
+}
+
+.service-detail-content{
+    flex: 1;
+}
+
+.service-number{
+    display: inline-block;
+    margin-bottom: 5px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    color: #6bbbd8;
+    letter-spacing: 2px;
+}
+
+.service-detail-content h2{
+    margin: 5px 0 12px;
+
+    color: #234b63;
+    font-size: 28px;
+}
+
+.service-detail-content p{
+    color: #607d8b;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.service-features{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.service-features div{
+    padding: 10px 14px;
+
+    background: #f3fbfe;
+    border-radius: 10px;
+
+    color: #416b7d;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.service-features span{
+    color: #4faac9;
+    font-weight: bold;
+    margin-right: 7px;
+}
+
+/* Mobile */
+@media (max-width: 700px){
+
+    .service-details{
+        padding: 55px 5%;
+    }
+
+    .service-detail-card{
+        padding: 25px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .service-detail-icon{
+        min-width: 70px;
+        width: 70px;
+        height: 70px;
+        font-size: 30px;
+    }
+
+    .service-detail-content h2{
+        font-size: 23px;
+    }
+
+    .service-features{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Note: HTML footer markup was removed from this CSS file. */
+
+/* =========================================================
+   MEMBERSHIP PAGE — FOOTER FIX
+========================================================= */
+
+/* Footer brand column */
+.footer-brand .logo{
+    font-size: 25px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer-brand .logo span{
+    color: #26d9f4;
+}
+
+.footer-brand p{
+    color: #91a7b3;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 300px;
+    margin-bottom: 18px;
+}
+
+/* Social icons — clickable aur clean */
+.social{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.social a{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #f5f9fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.social a:hover{
+    background: #26d9f4;
+    transform: translateY(-3px);
+}
+
+.social a img{
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* Footer links */
+.footer-links h3{
+    font-size: 13px;
+    color: white;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.footer-links a{
+    display: block;
+    color: #9eafb8;
+    font-size: 13px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover{
+    color: #25d9f3;
+    padding-left: 4px;
+}
+
+.footer-links p{
+    color: #9eafb8;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-contact-btn{
+    border: 1px solid #25cfe9;
+    display: inline-block !important;
+    padding: 9px 18px;
+    margin-top: 8px;
+    color: #25d9f3 !important;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.footer-contact-btn:hover{
+    background: #25cfe9;
+    color: #06151f !important;
+}
+
+/* Footer bottom */
+.footer-bottom{
+    max-width: 1200px;
+    margin: auto;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: #728892;
+    font-size: 12px;
+    flex-wrap: wrap;
+}
+
+.bottom-links{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.bottom-links a{
+    color: #81949e;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.bottom-links a:hover{
+    color: #25d9f3;
+}
+
+
+/* =========================================================
+   REVIEWS SECTION KE NEECHE GAP
+========================================================= */
+
+.reviews-section{
+    padding-bottom: 110px !important;
+}
+
+/* Agar reviews ke baad footer hai toh footer ke upar gap */
+.reviews-section + footer{
+    margin-top: 0 !important;
+}
+
+
+/* =========================================================
+   MEMBERSHIP PAGE — PLAN BOXES GAP FIX
+========================================================= */
+
+.plans-container .plan-card{
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.plans-container .plan-top{
+    padding: 35px 25px 30px !important;
+    margin-bottom: 0 !important;
+}
+
+.plans-container .plan-card .plan-name{
+    margin: 10px 0 18px !important;
+}
+
+.plans-container .plan-card .price{
+    margin: 12px 0 0 !important;
+}
+
+.plans-container .plan-body{
+    padding: 32px 28px 35px !important;
+}
+
+.plans-container .plan-body ul{
+    margin-bottom: 25px !important;
+}
+
+.plans-container .plan-body li{
+    padding: 10px 0 !important;
+}
+
+/* Reviews aur Footer ke beech gap */
+.success-section {
+    padding-bottom: 100px !important; /* Gap add karne ke liye */
+}
+
+/* Agar reviews ke baad direct footer aa raha hai */
+.reviews-section {
+    padding-bottom: 100px !important;
+}
+
+/* Reviews Heading Fix */
+.success-section .section-tag,
+.reviews-section .section-tag {
+    color: #20e0ff !important; /* Light Blue color */
+    background: transparent !important; 
+    border: 1px solid #20e0ff;
+}
+
+.success-section .membership-heading h2,
+.reviews-section .reviews-heading h2 {
+    color: #ffffff !important;
+}
+
+.success-section .membership-heading h2 span,
+.reviews-section .reviews-heading h2 span {
+    color: #e4c35d !important; /* Yellow color for "Members Say" */
+}
+
+/* =========================================================
+   SUCCESS STORIES / REVIEWS - DARK THEME FIX
+========================================================= */
+
+/* 1. Section ka Background Dark Karein */
+.success-section, 
+.reviews-section {
+    background: linear-gradient(135deg, #061a2d, #09375c, #0b5583) !important; /* Deep Dark Blue */
+    padding: 100px 8% !important; /* Upar aur neeche acha gap */
+}
+
+/* 2. "SUCCESS STORIES" Tag Box */
+.success-section .section-tag,
+.reviews-section .section-tag,
+.reviews-heading p {
+    background: rgba(255, 255, 255, 0.1) !important; /* Thora transparent dark */
+    color: #20e0ff !important; /* Bright Cyan Text */
+    border: 1px solid #20e0ff !important;
+    padding: 8px 18px !important;
+    border-radius: 30px !important;
+    display: inline-block !important;
+    font-weight: 800 !important;
+    letter-spacing: 2px !important;
+}
+
+/* =========================================================
+   SUCCESS STORIES / REVIEWS - LIGHT BLUE THEME FIX
+========================================================= */
+
+/* 1. Section ka Background Light Blue (Gradient) */
+.success-section, 
+.reviews-section {
+    background: linear-gradient(135deg, #e0f7fa, #b2ebf2, #80deea) !important; /* Soft Light Blue */
+    padding: 100px 8% !important;
+}
+
+/* 2. "SUCCESS STORIES" Tag Box */
+.success-section .section-tag,
+.reviews-section .section-tag,
+.reviews-heading p {
+    background: #ffffff !important; /* White background */
+    color: #087ca8 !important; /* Dark Blue Text */
+    border: 2px solid #087ca8 !important; /* Dark Blue Border */
+    padding: 8px 18px !important;
+    border-radius: 30px !important;
+    display: inline-block !important;
+    font-weight: 800 !important;
+    letter-spacing: 2px !important;
+}
+
+/* 3. Heading Colors ("WHAT OUR" aur "MEMBERS SAY") */
+.success-section .membership-heading h2,
+.reviews-heading h2 {
+    color: #073b72 !important; /* Dark Blue for WHAT OUR */
+    font-family: Arial, sans-serif !important;
+    font-size: 38px !important;
+    margin-top: 15px !important;
+}
+
+/* "MEMBERS SAY" wale span ka color thora alag (Dark Cyan / Teal) */
+.success-section .membership-heading h2 span,
+.reviews-heading h2 span {
+    color: #008dbd !important; 
+}
+
+/* 4. Reviews Boxes (Cards) */
+.review-card {
+    background: #ffffff !important;
+    border: 1px solid #b8eefb !important; /* Soft blue border */
+    border-radius: 18px !important;
+    padding: 35px 28px !important;
+    box-shadow: 0 10px 30px rgba(10, 113, 170, 0.15) !important; /* Soft shadow */
+}
+
+/* Box ke andar ka text dark aur readable ho */
+.review-card > p {
+    color: #234b63 !important; /* Dark Slate text */
+}
+
+/* Naam aur Post ka color */
+.review-card h4 {
+    color: #073b72 !important; /* Dark Blue */
+    font-size: 18px !important;
+}
+.review-card small {
+    color: #087ca8 !important;
+    font-weight: 700 !important;
+}
+
